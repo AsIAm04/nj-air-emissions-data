@@ -22,3 +22,5 @@ Data files behind the AsIAm **NJ Air Emissions Atlas**. Paths are in the map's o
 
 ## Modeled tract emissions
 Not stored; the page computes them: county building emissions × tract share of occupied homes, plus county road emissions × (½ share of residents + ½ share of major-highway km), plus facilities in the tract. Fires and farm soils are not allocated.
+
+- `data/nj_municipal_boundaries_projected.json`: NJ municipal boundaries (NJ Office of GIS, via @njam-data/new-jersey-municipalities), interior borders as one SVG path in the atlas projection, plus label points `[name, x, y, county, sq_miles]` for 565 municipalities.
